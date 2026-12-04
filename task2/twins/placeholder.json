@@ -1,0 +1,6 @@
+{
+  "_note": "Task 1 보정 전 가상 값. 실측(질량·크기)과 보정(마찰·반발) 후 팀원별 파일로 복사해서 바꾼다.",
+  "name": "placeholder",
+  "block": {"mass": 0.10, "friction": 0.35},
+  "ball": {"radius": 0.033, "mass": 0.057, "hollow": true, "solref": [-20000, -26]}
+}

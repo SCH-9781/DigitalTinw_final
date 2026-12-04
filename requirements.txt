@@ -1,0 +1,6 @@
+# Python 3.11 에서 확인
+mujoco==3.8.1        # MjSpec API 를 쓰므로 버전 고정
+numpy>=2.0
+imageio>=2.37        # --video 사용 시 (mp4 저장)
+imageio-ffmpeg>=0.6
+pillow>=11.0         # --video 사용 시 (프레임 묶음 png)
